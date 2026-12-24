@@ -2,19 +2,19 @@
 <html lang="ar" dir="rtl">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تنبيهات الطلبات الفورية | Instant Order Alerts</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>تنبيهات الطلبات الفورية</h1><p>طريقة الإعداد خلال دقيقتين</p><nav><a href="index.html">الرئيسية</a><a href="privacy.html">سياسة الخصوصية</a><a href="#en">English</a></nav></header>
+<header><h1>تنبيهات الطلبات الفورية</h1><p>طريقة الإعداد خلال دقيقتين</p><nav><a href="index.html">الرئيسية</a><a href="faq.html">الأسئلة الشائعة</a><a href="privacy.html">سياسة الخصوصية</a><a href="#en">English</a></nav></header>
 <main>
 <div class="card"><h2>تيليجرام</h2><ol>
 <li>افتح <b>@BotFather</b> في تيليجرام وأرسل <code>/newbot</code>، واختر اسماً للبوت، ثم انسخ الرمز (Token).</li>
 <li>أرسل <code>/start</code> لبوتك، أو أضفه إلى مجموعة فريقك.</li>
-<li>في إعدادات التطبيق في سلة الصق الرمز واحفظ. إذا تركت خانة معرف المحادثة فارغة يعرض لك التطبيق المحادثات التي وصلت للبوت، انسخ المعرف والصقه ثم احفظ.</li>
+<li>في إعدادات التطبيق في سلة الصق الرمز واترك خانة معرف المحادثة فارغة ثم احفظ. يرسل البوت في كل محادثة وصلته رسالة فيها معرفها، انسخه والصقه في خانة المعرف ثم احفظ مرة أخرى.</li>
 <li>تصلك رسالة تجريبية تؤكد الربط. يمكنك إضافة أكثر من معرف مفصولة بفاصلة.</li></ol></div>
 <div class="card"><h2>ديسكورد وسلاك</h2><ul><li>ديسكورد: إعدادات القناة ← التكاملات ← Webhooks ← نسخ الرابط.</li><li>سلاك: أنشئ Incoming Webhook وانسخ الرابط.</li></ul></div>
 <div class="card"><h2>Webhook مخصص</h2><p>يرسل التطبيق طلب POST بصيغة JSON فيه <code>event</code> و<code>title</code> و<code>lines</code> و<code>url</code> و<code>data</code> (بيانات الحدث كما ترسلها سلة). إذا أدخلت مفتاحاً سرياً تجد التوقيع في الترويسة <code>X-Alerts-Signature</code> بصيغة <code>sha256=HMAC</code> لجسم الطلب. يعمل مع n8n وMake وZapier وخوادمك.</p></div>
 <div class="card"><h2>الأحداث</h2><ul><li>طلب جديد (مع حد أدنى اختياري للإجمالي)</li><li>تغيير حالة الطلب</li><li>طلب ملغي، طلب مسترجع</li><li>مخزون منخفض</li><li>سلة متروكة</li><li>عميل جديد</li></ul><p class="muted">يمكنك إخفاء جوال العميل من الرسائل، واختيار لغة الرسائل العربية أو الإنجليزية.</p></div>
 <div class="card" id="en" dir="ltr" lang="en"><h2>Setup (English)</h2><ol>
 <li>Telegram: message <b>@BotFather</b>, send <code>/newbot</code>, copy the token. Send <code>/start</code> to your bot or add it to your team group.</li>
-<li>Paste the token in the app settings on Salla and save. Leave the chat ID empty and the app lists the chats that reached your bot; paste the ID and save again. A test message confirms the link.</li>
+<li>Paste the token in the app settings on Salla and save. Leave the chat ID empty: the bot posts the ID into every chat that reached it. Paste it and save again. A test message confirms the link.</li>
 <li>Discord: channel settings → Integrations → Webhooks → copy URL. Slack: create an Incoming Webhook.</li>
 <li>Custom webhook: JSON POST with <code>event</code>, <code>title</code>, <code>lines</code>, <code>url</code>, <code>data</code>; with a secret, <code>X-Alerts-Signature: sha256=&lt;HMAC of the body&gt;</code>.</li></ol></div>
 </main>
