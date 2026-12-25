@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>سجل الطلبات في Google Sheets | Google Sheets order log</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>سجل الطلبات في Google Sheets</h1><p>كل طلب في متجرك على سلة يُسجَّل تلقائياً في جدولك</p><nav><a href="index.html">الرئيسية</a><a href="privacy.html">سياسة الخصوصية</a><a href="#en">English</a></nav></header>
+<main>
+<div class="card"><h2>طريقة الإعداد</h2><ol>
+<li>أنشئ جدولاً جديداً في <b>Google Sheets</b> بحسابك.</li>
+<li>اضغط <b>مشاركة</b> وأضف البريد <code dir="ltr">orders@salla-sheets-log.iam.gserviceaccount.com</code> بصلاحية <b>محرر</b>.</li>
+<li>انسخ رابط الجدول من المتصفح والصقه في إعدادات التطبيق في سلة، واختر السجلات التي تريدها ثم احفظ.</li>
+<li>ينشئ التطبيق تبويباً لكل سجل مع عناوين الأعمدة، وتبدأ الطلبات بالظهور فور وصولها.</li></ol></div>
+<div class="card"><h2>السجلات</h2><ul>
+<li><b>الطلبات:</b> رقم الطلب، التاريخ، الحالة، العميل، الجوال، البريد، المدينة، الدفع، شركة الشحن، المنتجات، عدد القطع، المجموع الفرعي، الشحن، الضريبة، الإجمالي، رابط الطلب. يُحدَّث الصف نفسه عند تغيير الحالة أو الإلغاء أو الاسترجاع.</li>
+<li><b>العملاء:</b> الاسم، الجوال، البريد، المدينة، الدولة، تاريخ التسجيل.</li>
+<li><b>السلال المتروكة:</b> العميل، عدد المنتجات، الإجمالي، رابط إكمال الطلب.</li></ul><p class="muted">يمكنك إخفاء جوال العميل وبريده من الجدول، واختيار لغة العناوين العربية أو الإنجليزية.</p></div>
+<div class="card"><h2>أسئلة شائعة</h2>
+<p><b>ظهرت رسالة خطأ عند الحفظ؟</b> تأكد أن الرابط لجدول Google Sheets، وأنك شاركته مع البريد أعلاه بصلاحية محرر وليس عارض.</p>
+<p><b>هل أستطيع إضافة أعمدة أو معادلات؟</b> نعم، أضفها بعد آخر عمود أو في تبويب آخر. لا تغيّر عمود المعرف الأول لأن التطبيق يحدّث الصفوف عن طريقه.</p>
+<p><b>هل تُسجَّل الطلبات القديمة؟</b> يسجل التطبيق الطلبات من وقت التثبيت، وأي طلب قديم يتغير وضعه يُضاف عند تحديثه.</p>
+<p><b>من يرى بياناتي؟</b> الجدول ملكك وحدك. التطبيق يكتب فيه فقط ولا يحفظ نسخة لدينا. التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.</p></div>
+<div class="card" id="en" dir="ltr" lang="en"><h2>Setup (English)</h2><ol>
+<li>Create a new Google Sheet in your account.</li>
+<li>Click <b>Share</b> and add <code>orders@salla-sheets-log.iam.gserviceaccount.com</code> as <b>Editor</b>.</li>
+<li>Paste the sheet link in the app settings on Salla, pick the logs you want and save.</li>
+<li>The app adds a tab with headers for each log. Orders appear as they arrive, and the same row updates on status changes, cancellations and refunds.</li></ol>
+<p>Logs: orders, customers, abandoned carts. You can hide customer phone and email, and pick Arabic or English headers. Add your own columns after the last one; keep the first ID column as it is.</p></div>
+</main>
+<footer>Smart Support</footer>
+</body></html>
